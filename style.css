@@ -1,0 +1,853 @@
+* {
+    box-sizing: border-box;
+}
+ 
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+ 
+body {
+    margin: 0px;   
+    font-family: Arial;   
+}
+
+
+/*HOMEPAGE*/
+.center {
+    background: url('homepagebg.jpg');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    flex-direction: column;
+    color: black;
+    font-size: 1.5rem;
+    font-family: "Bali";
+}
+.center p{
+    margin-top: 10px;
+    font-size: 1.8rem;
+}
+
+.center span{
+    color: orange;
+}
+
+.text-box{
+    gap: 5px;
+    margin-top: 5px;
+}
+
+.text {
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 30px;
+     
+}
+
+.btnone{
+    padding: 12px 25px;
+    background: orange;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+
+}
+
+/* NAVAGATION */
+.navbar {
+    background: #333;
+    display: flex;
+    flex-wrap: wrap;             
+    align-items: center;
+    padding: 0 20px;
+    margin-top: -10;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;  
+}
+
+.logo {
+   font-family: "Bali";
+   Font-size: 2rem;
+   margin-top: -5px;
+   padding: 10px 20px;
+   color: orange;
+  
+}
+
+
+/* HomeButton */
+
+.homebton {
+   font-family: "Bali";
+   Font-size: 1.5rem;
+   margin-top: -10px;
+   padding: 20px 30px;
+   color: orange;
+     
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    margin-left: auto;
+    margin-top: -1px;
+    gap: 4px;
+    
+}
+
+.navbar a {
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    
+}
+
+
+/* DROPDOWN */
+.dropdown {
+    position: relative;
+    margin-top: 15px;
+    font-size: 1.5rem;
+    margin-left: auto;
+    scroll-behavior: smooth;
+    scroll-padding-top: 450px;
+     
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: #444;
+    min-width: 150px;
+}
+
+.dropdown-content a {
+    display: block;
+}
+
+
+/* SHOW DROPDOWN */
+.dropdown:hover .dropdown-content  {
+    display: block;
+}
+
+
+/* HOVER EFFECT */
+.navbar a:hover {
+    background: orange;
+      
+}
+
+ 
+/* SECTIONS */
+ 
+.section {
+    padding: 100px;
+    padding-bottom: -100px;
+    margin-bottom: -70px;
+    margin-top: -5px;
+     
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+     
+}
+
+#home {
+  background-image: url('web.jpg');  
+  background-size: cover;
+  background-position: sticky;    
+  height: 60vh;             
+  display: flex;             
+  justify-content: left;               
+  text-align: left;
+  font-family: "Bali";
+  font-size: 4rem;
+  color: white;
+  
+}
+
+#home span  {
+color: orange;
+font-size: 10rem;
+ 
+}
+ 
+/* About Us*/
+
+#about1 { 
+justify-content: center;
+align-items: center;
+text-align: center;
+color: black;
+font-size: 1.5rem;
+font-family: Bali;
+padding: 60px ;
+margin-bottom: 80px;
+ 
+}
+
+#about1 p{
+font-size: 2rem;
+font-family: Bali;
+max-width: 60%;
+justify-content: center;
+align-items: center;
+text-align: center; 
+margin: 0px auto;
+}
+
+
+ /* Rooms */
+
+.rooms {
+    color: white;
+    font-size: 1.5rem;
+    font-family: "Bali";
+    display: flex;
+    justify-content: center;
+     
+}
+
+#room {
+    background-color: #587EA0;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    margin-bottom: 10px;
+
+}
+
+ 
+#room img {
+  border: 4px solid white;
+  width: 100%;
+  height: 800px;
+  border-radius: 5px;
+}
+
+.btnroom {
+    display: inline-block;
+    background: #5a6268;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btnroom:hover {
+    background: orange;  
+    transform: translateY(-2px);  
+}
+
+
+.btnback {
+    display: inline-block;
+    background: #5a6268;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+     
+}
+
+.btnback:hover {
+    background: orange;
+    transform: translateY(-2px);
+}
+
+
+.price-table {
+    background: white;
+    border: 2px solid #587EA0;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto; /* Centers the table */
+    width: 50%; /* 50% width */
+}
+
+.price-table table {
+    width: 90%;
+}
+
+.price-table td {
+    padding: 12px 20px;
+    text-align: left;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.price-table td:first-child {
+    font-weight: 500;
+    color: #587EA0;
+    width: 60%;
+}
+
+.price-table td:last-child {
+    text-align: right;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #28a745;
+}
+
+
+  /* Hotel Gallery*/
+  
+#gallery{
+  padding-bottom: 60px;
+  background: url('gallerybk.jpg');
+  background-size: cover;
+  text-align: center;
+  font-family: "Bali";
+  justify-content: center;
+  align-items: center; 
+  color: black;
+  font-size: 1.5rem;
+  margin-bottom: 80px;
+}
+
+
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 50px;
+  margin-top: -25px
+  
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  border-color: yellow;
+}
+
+/* Services */
+
+.service{
+  color: black;
+    font-size: 1.5rem;
+    font-family: "Bali";
+    display: flex;
+    justify-content: center;
+}
+
+.btn{
+background: #333;
+
+}
+
+#serve {
+  padding: 50px;
+  background: url('servicebg.jpg');
+  background-size: cover;
+  text-align: center;
+  font-family: "Bali";
+  justify-content: center;
+  align-items: center; 
+  color: black;
+  font-size: 1.5rem;
+   
+}
+#serve a{
+justify-content: center;
+text-align: center;
+align-items: center;
+}
+
+.service-container {
+ display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 50px;
+}
+
+.service-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.content-box {
+    background-color: #f8f9fa;  
+    border: 2px solid #587EA0;  
+    border-radius: 15px;
+    padding: 30px;
+    margin: 40px auto;
+    max-width: 8000px;
+    text-align: center;
+    
+}
+
+.content-box h1 {
+    color: #587EA0;
+    margin-bottom: 20px;
+    font-size: 2.8rem;
+}
+
+.content-box p {
+    color: #333;
+    font-size: 1.7rem;
+    line-height: 1.5;
+}
+
+
+ 
+ /* SIMPLE EVENTS SECTION - EQUAL ALIGNMENT */
+#events {
+    padding: 40px 180px;
+    background: #f8f9fa;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: -100px;
+    font-family: 'Bali';
+     
+}
+
+#events h1 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#events p {
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.events-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.event-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 350px;
+    height: 750px;  
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 45px;
+    transition: transform 0.3s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+.event-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.event-top {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.event-content h2 {
+    color: #e74c3c;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    margin-top: 0;
+}
+
+.event-content p {
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    flex-grow: 1;
+}
+
+.event-features {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 25px 0;
+    flex-grow: 0;
+}
+
+.event-features li {
+    padding: 5px 0;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.event-features li::before {
+    content: "✓ ";
+    color: #27ae60;
+}
+
+.event-bottom {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+ 
+.btnevent {
+    display: block;
+    width: 100%;
+    background: #e74c3c;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+.btnevent:hover {
+    background: #c0392b;
+    color: white;
+}
+
+
+
+
+ /* REVIEWS */
+.reviews-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+  
+}
+
+.review-card {
+  background: #ffffff;
+  padding: 15px;
+  width: 800px;
+  border: 3px solid #ddd;
+  border-radius: 8px;
+  transition: all 0.3s ease; 
+  cursor: pointer;
+   
+}
+#reviews{
+font-size: 1.5rem;
+font-family: "Bali";
+background: url('gallerybg.jpg');
+background-size: cover;
+margin-top: 20px; 
+}
+ 
+.review-card h3 {
+font-size: 1.5rem;
+}
+
+.review-card p {
+font-size: 1.5rem;
+
+}
+
+.review-card:hover {
+  transform: translateY(-8px); 
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);  
+  border-color: orange;  
+   
+}
+
+.stars {
+  color: gold;
+  transition: transform 0.2s ease;
+}
+
+.review-card:hover .stars {
+  transform: scale(1.1);  
+}
+
+
+ 
+/* FAQS */
+
+.faq-container {
+  max-width: 750px;
+  margin: 20px auto;
+}
+
+
+.faq {
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  overflow: hidden;
+   
+   
+}
+#faqs{
+margin-top: 50px;
+font-family: "Bali";
+font-size: 1.5rem;
+background: linear-gradient(rgba(0,0,0,0.05), rgba(0,0,0,0.10)), 
+              url('gallerybg.jpg');
+background-size: cover;
+ filter: brightness(1.2) saturate(0.8);
+}
+
+
+.faq-questions {
+  width: 100%;
+  padding: 15px;
+  background: #ddd;
+  color: black;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 1.6rem;
+  font-family: "Bali";
+  text-align: left;
+
+}
+
+.faq-questions:hover {
+  background: orange;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  background: #f9f9f9;
+  transition: max-height 0.3s;
+  padding: 0 15px;
+   font-size: 1.5rem;
+  font-family: "Bali";
+}
+
+.faq-questions:focus + .faq-answer {
+  max-height: 100px;
+  padding: 15px;
+}
+
+/* CONTACTS - SIMPLIFIED */
+
+#contact {
+font-family: 'Bali';
+}
+
+.contact-container {
+    max-width: 900px;
+    height: -80vh;
+    margin: 0 auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    margin-top: 100px;
+    border: 3px solid #ddd;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.contact-header {
+    background: #587EA0;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.contact-header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.contact-header p {
+    font-size: 1.2rem;
+}
+
+.contact-content {
+    padding: 40px;
+}
+
+ 
+.contact-item {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #333;
+}
+
+.contact-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+
+.contact-item p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.contact-item .icon {
+    font-size: 1.5rem;
+    color: #3498db;
+    margin-bottom: 15px;
+}
+
+.contact-form {
+    padding: 30px;
+    border-top: 1px solid #ddd;
+}
+
+.contact-form h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2c3e50;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+     
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid orange;
+    border-radius: 5px;
+    font-size: 1rem;
+      
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #3498db;
+    outline: none;
+     
+}
+
+.btn-submit {
+    background: #3498db;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn-submit:hover {
+    background: #2980b9;
+}
+
+
+/* TEAM  */
+.team-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  font-family: "Bali";
+  height: 15vh;
+}
+
+.team-card {
+  background: #ffffff;
+  padding: 15px;
+  width: 200px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: center; 
+  
+}
+
+.team-card img {
+  width: 100%;
+  height: 180px;
+  border-radius: 5px;
+}
+#team {
+font-size: 1.2rem;
+font-family: "Bali";
+margin-top: -30px;
+}
+
+/*  TESTIMONIAL */
+.testimonial-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.testimonial-card {
+  background: #ffffff;
+  padding: 15px;
+  width: 250px;
+  border: 1px solid orange;
+  border-radius: 8px;
+  font-style: italic;
+}
+
+.testimonial-card h4 {
+  text-align: right;
+  margin-top: 10px;
+}
+
+#testimonial {
+font-size: 1.2rem;
+font-family: 'Bali';
+margin-top: 110px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1e293b;
+    margin-bottom: -60px;
+    color: white;
+    font-size: 16px;
+}
